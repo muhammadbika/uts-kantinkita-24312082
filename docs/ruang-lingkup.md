@@ -7,7 +7,10 @@
 4. **Pelaporan Penjualan Pengelola**: Tampilan laporan penjualan harian dan penyaringan laporan berdasarkan rentang tanggal.
 5. **Penanganan Kendala Jaringan**: Menampilkan pesan kesalahan yang jelas ketika koneksi internet terputus.
 
-## Fitur Di Luar Lingkup (Rilis Pertama)
-1. **Integrasi Pembayaran Otomatis (Payment Gateway / E-Wallet API)**.
-2. **Layanan Pengantaran Makanan ke Ruang Kelas (Delivery)**.
-3. **Program Poin Loyalitas dan Kupon Diskon Dinamis**.
+## Fitur Di Luar Lingkup (Rilis Pertama) beserta Alasan Pengecualian
+1. **Integrasi Pembayaran Otomatis (Payment Gateway / E-Wallet API)**
+   - *Alasan dikecualikan*: Membutuhkan proses pendaftaran merchant resmi, biaya transaksi, serta pengujian keamanan pembayaran pihak ketiga yang melampaui durasi dan prioritas rilis pertama. Pada rilis awal, kasir cukup mencatat metode pembayaran secara manual (tunai/QRIS statis).
+2. **Layanan Pengantaran Makanan ke Ruang Kelas (Delivery)**
+   - *Alasan dikecualikan*: Kantin kampus belum memiliki kurir internal dan alur utama rilis pertama berfokus pada pengambilan mandiri (self-pickup) melalui preorder.
+3. **Program Poin Loyalitas dan Kupon Diskon Dinamis**
+   - *Alasan dikecualikan*: Bukan kebutuhan inti operasional transaksi harian dan dapat ditambahkan pada rilis lanjutan setelah sistem kasir serta preorder stabil.
