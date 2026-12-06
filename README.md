@@ -1,6 +1,6 @@
 # KantinKita ” Manajemen Repositori Proyek (UTS PPL)
 
-Repositori publik ini dibuat untuk memenuhi Ujian Tengah Semester (UTS) Praktik GitHub Mata Kuliah Proyek Perangkat Lunak (INF 224102) â€” Peserta `24312082`.
+Repositori publik ini dibuat untuk memenuhi Ujian Tengah Semester (UTS) Praktik GitHub Mata Kuliah Proyek Perangkat Lunak (INF 224102) Peserta `24312082`.
 
 ## Tujuan Singkat KantinKita
 KantinKita adalah aplikasi layanan kantin kampus untuk membantu kasir mencatat transaksi secara akurat, memudahkan mahasiswa memesan makanan (preorder) dan memantau status pesanan, membantu pemilik stan mengelola menu serta stok, dan menyediakan laporan penjualan bagi pengelola kantin.
