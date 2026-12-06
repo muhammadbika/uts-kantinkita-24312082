@@ -1,4 +1,4 @@
-# KantinKita â€” Manajemen Repositori Proyek (UTS PPL)
+# KantinKita ” Manajemen Repositori Proyek (UTS PPL)
 
 Repositori publik ini dibuat untuk memenuhi Ujian Tengah Semester (UTS) Praktik GitHub Mata Kuliah Proyek Perangkat Lunak (INF 224102) â€” Peserta `24312082`.
 
